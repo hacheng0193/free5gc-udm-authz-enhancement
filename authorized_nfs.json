@@ -1,0 +1,7 @@
+{
+    "instances": {
+        "b84c4f0a-6010-4972-8480-e44e625b9ee1": ["POST", "PATCH", "DELETE"],
+        "b84c4f0a-6010-4972-8480-e44e625b9ee2": ["POST", "DELETE"],
+        "b84c4f0a-6010-4972-8480-e44e625b9ee3": ["POST", "PATCH"]
+    }
+}
